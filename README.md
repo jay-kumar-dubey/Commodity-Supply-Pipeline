@@ -219,7 +219,7 @@ cp .env.example .env
 
 # 4. Run ingestion
 python ingestion/fetch_eia.py
-python ingestion/fetch_bdi.py
+python ingestion/fetch_ppifis.py
 
 # 5. Run dbt transformations
 cd dbt_pipeline
@@ -255,6 +255,6 @@ Prefect 3's ConcurrentTaskRunner uses Python's multiprocessing spawn method on W
 ## Author
 
 **Jay Kumar Dubey**
-MCA — VIT Bhopal (CGPA 8.88) · Graduating 2026
+MCA — VIT Bhopal (CGPA 8.41) · Graduating 2027
 
 [LinkedIn](https://linkedin.com/in/jay-kumar-dubey-137b2823a) · [GitHub](https://github.com/jay-kumar-dubey)
